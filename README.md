@@ -5,11 +5,11 @@ Aa Creation &amp; trained ProtoClone formed by Clone Env &amp; a Part of the Clo
 
 ### `The Genesis of a Bionic ProtoClone`
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/PROJECT-Clones.Clone-00D4FF?style=for-the-badge&logo=robotframework&logoColor=white](https://img.shields.io/badge/PROJECT-Clones.Clone-00D4FF?style=for-the-badge\&logo=robotframework\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/DOMAIN-Embodied_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/DOMAIN-Embodied_AI-8A2BE2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/RESEARCH-Bionic_Robotics-00FF99?style=for-the-badge](https://img.shields.io/badge/RESEARCH-Bionic_Robotics-00FF99?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/STATUS-Experimental-orange?style=for-the-badge](https://img.shields.io/badge/STATUS-Experimental-orange?style=for-the-badge)" /> \</p>
+<img width="736" height="920" alt="Anime Cyberverse _ Augmentation Digest EP-2 Empower Your Potential_ The Next Step in Human Evolution - - - #cybernetic #cybernetic #augmentation #cyborg_  _ Instagram jpg" src="https://github.com/user-attachments/assets/19f074bf-0c4f-4bef-a885-91fa118d8510" />
 
-\<p align="center">   \<b>CREATE. TRAIN. SIMULATE. EVOLVE.\</b> \</p>
 
-\<p align="center">   \<i>"A machine is built. A ProtoClone is created, trained, and evolved."\</i> \</p>
+<img width="706" height="1178" alt="Westworld Season 2 - Fractured FX Inc" src="https://github.com/user-attachments/assets/3c73c87f-b6d8-4912-9ad6-81e6668fe237" />
+
 
 ---
 
@@ -164,6 +164,14 @@ flowchart TB
     K --> G
     M --> H
 ```
+# SnapShots
+
+<img width="1536" height="2048" alt="GguK_RGbMAA5LCZ" src="https://github.com/user-attachments/assets/7349c504-204a-4b99-b6f3-88c8b8fadd59" />
+
+
+<img width="736" height="414" alt="d500e047-ad5e-44eb-aef9-772566a2dffb" src="https://github.com/user-attachments/assets/1dbe68ee-012a-4359-8fba-bcde3521cab3" />
+
+
 
 ---
 
@@ -305,6 +313,15 @@ erDiagram
     }
 ```
 
+# Clones Fleet Using Cluster LLm for ISynC
+
+<img width="1109" height="573" alt="figure-ai-botq-humanoid-production-2026 jpg" src="https://github.com/user-attachments/assets/06d8460b-bd74-4035-aede-ebad5802c709" />
+
+
+<img width="736" height="590" alt="Video_carousel_image jpg" src="https://github.com/user-attachments/assets/0ebaecde-eef0-4442-bd03-6f6d87146993" />
+
+
+
 ### Proposed DBMS Technologies
 
 - SQLite — Initial prototyping and local storage.
@@ -350,6 +367,21 @@ It is envisioned as a controlled environment for building, training, simulating,
 ```
 
 ---
+
+# Using CyberNet For Clones To Work & Move like a Fleet
+
+<img width="1280" height="720" alt="ec625ddcb6a67ff615180c945ff1d0cb jpg" src="https://github.com/user-attachments/assets/d3dbc1b4-7a84-4fa5-af70-dd7c8e5c2552" />
+
+
+
+<img width="1200" height="675" alt="nine-glossy-humanoid-robots-walking-in-sync-inside-a-spacious-industrial-room" src="https://github.com/user-attachments/assets/725d1d85-19e4-4390-be00-37c920886e00" />
+
+
+
+
+<img width="1200" height="600" alt="zRLTQY37c5oq-ee3 jpg" src="https://github.com/user-attachments/assets/25e926d3-d13a-4ad8-b3c1-5d31468dad6d" />
+
+
 
 ## 🛠️ 08. Proposed Technology Stack
 
